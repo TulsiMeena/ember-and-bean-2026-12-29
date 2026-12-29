@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tulsimeena.github.io/ember-and-bean-2026-12-29/sitemap.xml
